@@ -20,6 +20,7 @@
 • Documentação oficial de Pyhton.
 
 🧠 **Engenharia de Prompts**
+
 • **Exemplo de prompt:** 
   "Atue como um desenvolvedor Python. Considere que sou um estudante interessado pela linguagem, mas não tenho nenhum conhecimento. Faça um breve resumo de apresentação sobre Python."
 
