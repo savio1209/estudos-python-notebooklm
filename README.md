@@ -2,6 +2,13 @@
 
 ## 📖 **Projeto prático da DIO que utiliza o NotebookLM para criar um professor particular de Python, com curadoria de fontes, engenharia de prompts e material de estudo organizado.**
 
+## 📒 Caderno Temático no NotebookLM
+
+O caderno temático desenvolvido para este projeto pode ser acessado pelo link abaixo:
+
+🔗 **NotebookLM:** https://notebooklm.google.com/notebook/38cc62b5-4952-4dbe-be3c-32217db5c0de
+
+
 🎯 **Contexto e Objetivos**
 
 • **Contexto:**
