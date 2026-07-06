@@ -3,6 +3,7 @@
 ## 📖 **Projeto prático da DIO que utiliza o NotebookLM para criar um professor particular de Python, com curadoria de fontes, engenharia de prompts e material de estudo organizado.**
 
 🎯 **Contexto e Objetivos**
+
 • **Contexto:**
   A fim de garantir um espaço virtual seguro e confiável para aprendizado da linguagem de programação Python, surge a proposta de um tutor vitual capaz de auxiliar interessados em aprender Python de forma autodidata.
   
@@ -39,6 +40,7 @@
   Apesar da IA do NotebookLM ser direta e objetiva ao retornar o prompt, a resposta não se diferencia muito de outras IAs. Depois de analisar a resposta, observei que a possibilidade de um tom mais informal, mais próximo da forma como nos comunicamos no dia a dia, tornaria a comunicação mais eficiente e o aprendizado mais dinâmico.
 
 📘 **Miniguia de Estudo**
+
 • **Resumo do conteúdo:**
   Python é uma linguagem de programação de alto nível, interpretada e de propósito geral.
   Ela prioriza a legibilidade e a simplicidade, usando uma sintaxe clara e livre de muitos símbolos complexos, o que a torna ideal para iniciantes.
