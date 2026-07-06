@@ -53,9 +53,7 @@
   Recomenda-se usar letras minúsculas para nomes de variáveis para manter o padrão, além de adicionar comentários usando o símbolo # para explicar o que trechos específicos do código fazem.
   
 • Aplicações
-  É uma linguagem extremamente versátil. Pode ser usada para desenvolvimento de sites (com ferramentas como Django e Flask), análise de dados e Inteligência Artificial (com NumPy, pandas e TensorFlow), computação gráfica e automação de tarefas do dia a dia
-
-🎓 Conclusão
+  É uma linguagem extremamente versátil. Pode ser usada para desenvolvimento de sites (com ferramentas como Django e Flask), análise de dados e Inteligência Artificial (com NumPy, pandas e TensorFlow), computação gráfica e automação de tarefas do dia a dia.
   
 
-🎓 Conclusão
+🎓 
