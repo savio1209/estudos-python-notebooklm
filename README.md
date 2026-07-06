@@ -1,26 +1,26 @@
-📌 Tutor virtual de Pyhton para Iniciantes
+# 📌 **Tutor virtual de Pyhton para Iniciantes**
 
-📖 Projeto prático da DIO que utiliza o NotebookLM para criar um professor particular de Python, com curadoria de fontes, engenharia de prompts e material de estudo organizado.
+## 📖 **Projeto prático da DIO que utiliza o NotebookLM para criar um professor particular de Python, com curadoria de fontes, engenharia de prompts e material de estudo organizado.**
 
-🎯 Contexto e Objetivos
-• Contexto
+🎯 **Contexto e Objetivos**
+• **Contexto:**
   A fim de garantir um espaço virtual seguro e confiável para aprendizado da linguagem de programação Python, surge a proposta de um tutor vitual capaz de auxiliar interessados em aprender Python de forma autodidata.
   
-• Objetivo Geral
+• **Objetivo Geral:**
   Aprender os fundamentos da linguagem de programação Python.
   
-• Objetivos Específicos
+• **Objetivos Específicos:**
   Aprender a automatizar rotinas, análise de dados, desenvolvimento web, etc.
 
-📚 Curadoria de Fontes
+📚 **Curadoria de Fontes**
 • Link dos vídeos da plataforma YouTube, do canal "Curso em Vídeo", ministrados pelo prof. Gustavo Guanabara.
 • Documentação oficial de Pyhton.
 
-🧠 Engenharia de Prompts
-• Exemplo de prompt: 
+🧠 **Engenharia de Prompts**
+• **Exemplo de prompt:** 
   "Atue como um desenvolvedor Python. Considere que sou um estudante interessado pela linguagem, mas não tenho nenhum conhecimento. Faça um breve resumo de apresentação sobre Python."
 
-• Resultado: 
+• **Resultado:** 
   "Olá! Como desenvolvedor, fico muito feliz em te apresentar o Python.
   O Python é uma linguagem de programação criada em 1991 por Guido van Rossum.
   Curiosamente, o nome é uma homenagem ao grupo de humor britânico Monty Python, e não ao réptil.
@@ -32,27 +32,28 @@
   
   Gostaria de ver um exemplo bem simples de como é a "cara" de um código em Python para a gente dar o primeiro passo?
 
-• Ajustes realizados: "Atualize a apresentação, descartando a contextualização histórica e já introduzindo uma sintaxe básica e descritiva em Python. Considere um tom mais informal."
+• **Ajustes realizados:**
+  "Atualize a apresentação, descartando a contextualização histórica e já introduzindo uma sintaxe básica e descritiva em Python. Considere um tom mais informal."
 
-• Dificuldades Encontradas
+• **Dificuldades Encontradas:**
   Apesar da IA do NotebookLM ser direta e objetiva ao retornar o prompt, a resposta não se diferencia muito de outras IAs. Depois de analisar a resposta, observei que a possibilidade de um tom mais informal, mais próximo da forma como nos comunicamos no dia a dia, tornaria a comunicação mais eficiente e o aprendizado mais dinâmico.
 
-📘 Miniguia de Estudo
-• Resumo do conteúdo
+📘 **Miniguia de Estudo**
+• **Resumo do conteúdo:**
   Python é uma linguagem de programação de alto nível, interpretada e de propósito geral.
   Ela prioriza a legibilidade e a simplicidade, usando uma sintaxe clara e livre de muitos símbolos complexos, o que a torna ideal para iniciantes.
   
-• Principais conceitos
+• **Principais conceitos:**
   Você usará variáveis para guardar dados na memória do computador.
   Trabalhará com tipos primitivos básicos: números inteiros (int), números decimais (float), textos (str) e valores lógicos verdadeiro ou falso (bool).
   O controle do programa é feito por estruturas de decisão (if, elif, else) e laços de repetição (for, while).
   Mais à frente, aprenderá a agrupar vários dados usando listas, tuplas e dicionários.
 
-• Boas práticas
+• **Boas práticas:**
   Como o Python não usa chaves para separar blocos de código, o recuo correto das linhas (indentação) é obrigatório e fundamental para o programa funcionar.
   Recomenda-se usar letras minúsculas para nomes de variáveis para manter o padrão, além de adicionar comentários usando o símbolo # para explicar o que trechos específicos do código fazem.
   
-• Aplicações
+• **Aplicações:**
   É uma linguagem extremamente versátil. Pode ser usada para desenvolvimento de sites (com ferramentas como Django e Flask), análise de dados e Inteligência Artificial (com NumPy, pandas e TensorFlow), computação gráfica e automação de tarefas do dia a dia.
   
 
