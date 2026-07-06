@@ -14,7 +14,9 @@
   Aprender a automatizar rotinas, análise de dados, desenvolvimento web, etc.
 
 📚 **Curadoria de Fontes**
+
 • Link dos vídeos da plataforma YouTube, do canal "Curso em Vídeo", ministrados pelo prof. Gustavo Guanabara.
+
 • Documentação oficial de Pyhton.
 
 🧠 **Engenharia de Prompts**
